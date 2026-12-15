@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#102b4e">
   <meta name="description" content="Thư viện số trường học – nơi lưu trữ, khám phá và chia sẻ tài liệu học tập.">
   <title>Thư viện số | DIGITAL LIBRARY</title>
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
@@ -38,12 +38,24 @@
       </div>
       <div class="hero-points"><span>▣ Tài liệu học tập</span><span>◷ Truy cập linh hoạt</span><span>⌑ Chia sẻ tri thức</span></div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="art-orbit"></div>
-      <div class="art-book book-a">TRI THỨC</div>
-      <div class="art-book book-b">HỌC TẬP<br>MỖI NGÀY</div>
-      <div class="art-book book-c">THẾ GIỚI<br>Ý TƯỞNG</div>
-      <div class="art-note">ĐỌC · HỌC · KHÁM PHÁ</div>
+    <div class="hero-art hero-story-art" aria-label="Một số bìa truyện nổi bật">
+      <div class="story-glow"></div>
+      <div class="story-book story-book-one">
+        <img src="./images/cover-fairy-tales.jpg" alt="Bìa truyện cổ tích" />
+        <span>TRUYỆN CỔ TÍCH</span>
+      </div>
+      <div class="story-book story-book-two">
+        <img src="./images/cover-children.jpg" alt="Bìa truyện thiếu nhi" />
+        <span>TRUYỆN THIẾU NHI</span>
+      </div>
+      <div class="story-book story-book-three">
+        <img src="./images/cover-literature.jpg" alt="Bìa sách văn học" />
+        <span>TỦ SÁCH VĂN HỌC</span>
+      </div>
+      <div class="story-caption">
+        <strong>THẾ GIỚI TRONG TỪNG TRANG SÁCH</strong>
+        <small>ĐỌC · HỌC · KHÁM PHÁ</small>
+      </div>
     </div>
   </section>
 
@@ -143,6 +155,6 @@
 <div class="modal" id="modal" aria-hidden="true"><div class="modal-content"><button class="modal-close" id="closeModal" type="button" aria-label="Đóng">×</button><span class="eyebrow">THƯ VIỆN SỐ</span><h2 id="modalTitle">Thông báo</h2><p id="modalText"></p><button class="button-primary" id="confirmBtn" type="button">Đã hiểu</button></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./app.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

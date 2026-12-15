@@ -66,3 +66,22 @@ body{background:#fff;color:var(--text)}
 .about-section{background:linear-gradient(110deg,#303b86,#5e55b7 55%,#9256a8);box-shadow:0 18px 40px #4b469522}.about-symbol{background:#ffffff20;color:#ffe0a8}.about-section .eyebrow{color:#ffd9a9}.about-section h2{color:#fff}.about-section p{color:#e3e4ff}.about-section>a{color:#ffe0aa}footer{border-color:#eeecf6;color:#8587a0}footer b{color:#4f4c91}
 .modal-content{border:1px solid #eee9ff;box-shadow:0 25px 80px #0b0b3033}.modal-content h2{color:#30305e}.modal-close{color:#7774a0}.admin-panel{border-color:#e9e6f4}.admin-panel h3{color:#4c4795}.admin-member{border-color:#e8e6f2;background:#fcfbff}.admin-member button{background:linear-gradient(100deg,#5367d8,#8660d2)}
 @media(max-width:680px){.main-nav{background:#fff;border-color:#eeeafa}.hero{background:radial-gradient(circle at 85% 10%,#ffe6f0 0,transparent 30%),linear-gradient(130deg,#f5f4ff,#fff8fb)}.hero-points{gap:8px}.hero-points span{font-size:10px}.library-tab{min-height:104px}.stats{background:linear-gradient(105deg,#303b86,#5a55b9 48%,#8955a8)}.auth-panel{background:linear-gradient(120deg,#fff,#f8f6ff 60%,#fff5f8)}}
+
+
+/* ==========================================
+   HERO — REAL STORY COVER DISPLAY
+   Thay ảnh trong thư mục images để cập nhật bìa sách
+========================================== */
+.hero-story-art{height:390px;isolation:isolate}
+.story-glow{position:absolute;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle,#f4ddff 0%,#fce8f1 48%,#e9f0ff 78%);box-shadow:0 0 0 18px #ffffff80,0 25px 65px #8274ce20}
+.story-book{position:absolute;width:165px;height:235px;border-radius:5px 10px 10px 5px;overflow:hidden;background:#fff;box-shadow:0 22px 38px #24234b35;transform-style:preserve-3d}
+.story-book:before{content:"";position:absolute;z-index:2;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#0004,#fff3 45%,#0001);pointer-events:none}
+.story-book img{display:block;width:100%;height:100%;object-fit:cover}
+.story-book span{position:absolute;left:8px;right:8px;bottom:9px;padding:7px 5px;border-radius:5px;background:#ffffffdf;color:#29264e;text-align:center;font-size:8px;font-weight:900;letter-spacing:1px;box-shadow:0 3px 10px #0002}
+.story-book-one{left:8%;top:14%;transform:rotate(-13deg);z-index:1}
+.story-book-two{right:8%;top:12%;transform:rotate(11deg);z-index:2}
+.story-book-three{left:34%;bottom:2%;transform:rotate(-2deg);z-index:3;width:150px;height:215px}
+.story-caption{position:absolute;right:0;bottom:0;z-index:4;display:flex;flex-direction:column;gap:5px;padding:12px 15px;background:#fffF;border:1px solid #eee9ff;border-radius:10px;box-shadow:0 10px 28px #39366c18;color:#6255c8;text-align:center}
+.story-caption strong{font-size:9px;letter-spacing:1.1px}
+.story-caption small{font-size:8px;letter-spacing:1.5px;color:#8c80bd}
+@media(max-width:680px){.hero-story-art{height:310px;max-width:420px}.story-glow{width:220px;height:220px}.story-book{width:118px;height:168px}.story-book-one{left:8%;top:13%}.story-book-two{right:7%;top:12%}.story-book-three{left:34%;bottom:3%;width:108px;height:155px}.story-book span{font-size:7px;padding:5px 3px}.story-caption{right:0;bottom:-2px;padding:9px 10px}.story-caption strong{font-size:7px}}

@@ -765,7 +765,6 @@ function createMediaUploadFields() {
 
     const typeGroup = document.createElement("div");
     typeGroup.className = "form-group";
-    typeGroup.hidden = true; // Loại tải lên được đồng bộ theo tab thư viện.
     typeGroup.innerHTML = `
         <label for="uploadType">Loại tài liệu *</label>
         <select id="uploadType" required>
@@ -862,10 +861,6 @@ function createTypeFilters() {
             if (!view) return;
 
             currentType = view.type;
-            if (typeSelect) {
-                typeSelect.value = view.type;
-                updateUploadFields();
-            }
             tabs.forEach(item => {
                 const active = item === tab;
                 item.classList.toggle("active", active);
