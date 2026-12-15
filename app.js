@@ -572,43 +572,47 @@ function updateAuthInterface() {
     const adminPanel = document.getElementById("adminPanel");
 
     if (!currentUser) {
-        authStatus.textContent =
-            "Khách có thể xem tài liệu. Đăng nhập để sử dụng chức năng thành viên.";
-
-        authForm.hidden = false;
-        logoutButton.hidden = true;
-        adminPanel.hidden = true;
-
+        if (authStatus) {
+            authStatus.textContent =
+                "Khách có thể xem tài liệu. Đăng nhập hoặc đăng ký để trở thành thành viên.";
+        }
+        if (authForm) authForm.hidden = false;
+        if (logoutButton) logoutButton.hidden = true;
+        if (adminPanel) adminPanel.hidden = true;
     } else {
-        authForm.hidden = true;
-        logoutButton.hidden = false;
+        if (authForm) authForm.hidden = true;
+        if (logoutButton) logoutButton.hidden = false;
 
         if (!currentProfile) {
-            authStatus.textContent = "Không thể tải hồ sơ tài khoản.";
-            adminPanel.hidden = true;
-            return;
+            if (authStatus) {
+                authStatus.textContent =
+                    "Đã đăng nhập nhưng chưa tải được hồ sơ. Vui lòng tải lại trang hoặc liên hệ quản trị viên.";
+            }
+            if (adminPanel) adminPanel.hidden = true;
+        } else {
+            const roleName = isAdmin ? "QUẢN TRỊ VIÊN" : "THÀNH VIÊN";
+            const statusText = {
+                pending: "Đang chờ quản trị viên duyệt",
+                approved: "Đã được duyệt – có thể đăng tài liệu",
+                rejected: "Đăng ký bị từ chối"
+            };
+
+            if (authStatus) {
+                authStatus.textContent =
+                    `${currentUser.email} · ${roleName} · ${statusText[currentProfile.status] || "Chưa xác định trạng thái"}`;
+            }
+            if (adminPanel) adminPanel.hidden = !isAdmin;
         }
-
-        const roleName = isAdmin ? "QUẢN TRỊ VIÊN" : "THÀNH VIÊN";
-
-        const statusText = {
-            pending: "Đang chờ quản trị viên duyệt",
-            approved: "Đã được duyệt",
-            rejected: "Đăng ký bị từ chối"
-        };
-
-        authStatus.textContent =
-            `${currentUser.email} · ${roleName} · ${statusText[currentProfile.status]}`;
-
-        adminPanel.hidden = !isAdmin;
     }
 
+    // Mọi thành viên đã duyệt đều được đăng; admin có thêm quyền quản trị.
     updateUploadPermission();
 }
 
 function updateUploadPermission() {
-    const allowed = Boolean(currentUser) &&
-        Boolean(currentProfile) &&
+    // Không giới hạn quyền đăng theo role: member đã approved cũng được đăng.
+    // Admin được đăng vì profile admin cũng có status = approved.
+    const allowed = Boolean(currentUser && currentProfile) &&
         currentProfile.status === "approved";
 
     if (uploadButton) {
@@ -761,7 +765,7 @@ function createMediaUploadFields() {
 
     const typeGroup = document.createElement("div");
     typeGroup.className = "form-group";
-    typeGroup.hidden = true; // Loại tải lên được tự động chọn từ tab thư viện.
+    typeGroup.hidden = true; // Loại tải lên được đồng bộ theo tab thư viện.
     typeGroup.innerHTML = `
         <label for="uploadType">Loại tài liệu *</label>
         <select id="uploadType" required>
@@ -858,13 +862,10 @@ function createTypeFilters() {
             if (!view) return;
 
             currentType = view.type;
-
-            // Đồng bộ loại nội dung ở khu vực đăng tải với khu thư viện vừa chọn.
             if (typeSelect) {
                 typeSelect.value = view.type;
                 updateUploadFields();
             }
-
             tabs.forEach(item => {
                 const active = item === tab;
                 item.classList.toggle("active", active);
@@ -1416,4 +1417,3 @@ async function startWebsite() {
 }
 
 startWebsite();
-
