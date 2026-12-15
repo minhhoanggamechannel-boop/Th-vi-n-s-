@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#102b4e">
   <meta name="description" content="Thư viện số trường học – nơi lưu trữ, khám phá và chia sẻ tài liệu học tập.">
   <title>Thư viện số | DIGITAL LIBRARY</title>
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=3">
 </head>
 <body>
 <header class="site-header">
@@ -52,25 +52,6 @@
     <div><strong>24/7</strong><span>Truy cập linh hoạt</span></div>
     <div><strong>∞</strong><span>Khám phá tri thức</span></div>
   </section>
-
-<section id="authPanel" class="auth-panel">
-  <div class="auth-top">
-    <div>
-      <span class="eyebrow">KHU VỰC THÀNH VIÊN</span>
-      <h2>Đăng nhập / Đăng ký</h2>
-      <p class="auth-description">Đăng nhập để đăng tài liệu sau khi được quản trị viên duyệt. Khách vẫn có thể xem thư viện.</p>
-    </div>
-    <p id="authStatus">Đang kiểm tra tài khoản...</p>
-  </div>
-  <div id="authForm" class="auth-form">
-    <input id="authEmail" type="email" placeholder="Địa chỉ Gmail" autocomplete="email" aria-label="Địa chỉ Gmail">
-    <input id="authPassword" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)" autocomplete="current-password" aria-label="Mật khẩu">
-    <button id="loginButton" type="button" class="button-primary">Đăng nhập</button>
-    <button id="registerButton" type="button" class="button-secondary">Đăng ký</button>
-  </div>
-  <button id="logoutButton" type="button" class="button-secondary" hidden>Đăng xuất</button>
-  <div id="adminPanel" class="admin-panel" hidden><h3>⚙ Quản trị thành viên</h3><p>Danh sách tài khoản đang chờ duyệt:</p><div id="pendingMembers">Đang tải...</div></div>
-</section>
 
   <section class="library-section" id="library">
     <div class="section-heading">
@@ -138,7 +119,17 @@
 
 <footer><b>THƯ VIỆN SỐ</b><span>© 2026 · THƯ VIỆN SỐ TRƯỜNG HỌC</span><span>ĐỌC · HỌC · KHÁM PHÁ</span></footer>
 
-
+<section id="authPanel" class="auth-panel">
+  <div class="auth-top"><div><span class="eyebrow">KHU VỰC THÀNH VIÊN</span><h2>Tài khoản thư viện</h2></div><p id="authStatus">Đang kiểm tra tài khoản...</p></div>
+  <div id="authForm" class="auth-form">
+    <input id="authEmail" type="email" placeholder="Địa chỉ Gmail" autocomplete="email" aria-label="Địa chỉ Gmail">
+    <input id="authPassword" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)" autocomplete="current-password" aria-label="Mật khẩu">
+    <button id="loginButton" type="button" class="button-primary">Đăng nhập</button>
+    <button id="registerButton" type="button" class="button-secondary">Đăng ký</button>
+  </div>
+  <button id="logoutButton" type="button" class="button-secondary" hidden>Đăng xuất</button>
+  <div id="adminPanel" class="admin-panel" hidden><h3>⚙ Quản trị thành viên</h3><p>Danh sách tài khoản đang chờ duyệt:</p><div id="pendingMembers">Đang tải...</div></div>
+</section>
 
 <div class="modal" id="modal" aria-hidden="true"><div class="modal-content"><button class="modal-close" id="closeModal" type="button" aria-label="Đóng">×</button><span class="eyebrow">THƯ VIỆN SỐ</span><h2 id="modalTitle">Thông báo</h2><p id="modalText"></p><button class="button-primary" id="confirmBtn" type="button">Đã hiểu</button></div></div>
 
