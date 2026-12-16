@@ -872,6 +872,13 @@ function createTypeFilters() {
             if (title) title.textContent = view.title;
             if (description) description.textContent = view.description;
 
+            // Đồng bộ khu đăng tải theo khu vực thư viện đang chọn.
+            // PDF -> hiện ô chọn PDF; Hình ảnh/Video -> hiện ô chọn media tương ứng.
+            if (typeSelect) {
+                typeSelect.value = view.type;
+                updateUploadFields();
+            }
+
             renderDocuments();
         });
     });
