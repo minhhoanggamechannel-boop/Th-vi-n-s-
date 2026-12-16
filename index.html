@@ -1,28 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#102b4e">
+  <meta name="theme-color" content="#303b86">
   <meta name="description" content="Thư viện số trường học – nơi lưu trữ, khám phá và chia sẻ tài liệu học tập.">
   <title>Thư viện số | DIGITAL LIBRARY</title>
-  <link rel="stylesheet" href="./style.css?v=6">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header class="site-header">
   <a class="brand" href="#home" aria-label="Thư viện số">
     <span class="brand-mark">D</span>
-    <span>
-      <b>THƯ VIỆN SỐ</b>
-      <small>THƯ VIỆN SỐ TRƯỜNG HỌC</small>
-    </span>
+    <span><b>THƯ VIỆN SỐ</b><small>THƯ VIỆN SỐ TRƯỜNG HỌC</small></span>
   </a>
-
   <button class="menu-toggle" id="menuBtn" type="button" aria-label="Mở menu">☰</button>
-
   <nav class="main-nav" id="navbar">
     <a href="#home">Trang chủ</a>
     <a href="#library">Thư viện</a>
@@ -30,39 +22,20 @@
     <a href="#about">Giới thiệu</a>
     <a href="#authPanel">Tài khoản</a>
   </nav>
-
   <a class="header-cta" href="#upload">＋ Đăng tài liệu</a>
 </header>
 
 <main>
-
-  <!-- TRANG CHỦ -->
   <section class="hero" id="home">
-
     <div class="hero-copy">
       <span class="eyebrow">✦ KHÔNG GIAN TRI THỨC TRỰC TUYẾN</span>
-
-      <h1>
-        Mở trang sách.<br>
-        <em>Mở chân trời mới.</em>
-      </h1>
-
-      <p>
-        Nơi lưu trữ, khám phá và chia sẻ tài liệu,
-        hình ảnh cùng video học tập dành cho thầy cô và học sinh.
-      </p>
-
+      <h1>Mở trang sách.<br><em>Mở chân trời mới.</em></h1>
+      <p>Nơi lưu trữ, khám phá và chia sẻ tài liệu, hình ảnh cùng video học tập dành cho thầy cô và học sinh.</p>
       <div class="hero-search">
         <span aria-hidden="true">⌕</span>
-        <input
-          id="searchInput"
-          type="search"
-          placeholder="Tìm tên tài liệu, tác giả hoặc nội dung..."
-          aria-label="Tìm kiếm tài liệu"
-        >
+        <input id="searchInput" type="search" placeholder="Tìm tên tài liệu, tác giả hoặc nội dung..." aria-label="Tìm kiếm tài liệu">
         <button id="searchBtn" type="button">Tìm kiếm</button>
       </div>
-
       <div class="hero-points">
         <span>▣ Tài liệu học tập</span>
         <span>◷ Truy cập linh hoạt</span>
@@ -70,260 +43,125 @@
       </div>
     </div>
 
-    <!-- BỘ SƯU TẬP BÌA TRUYỆN -->
     <div class="hero-art hero-story-art" aria-label="Bộ sưu tập sách nổi bật">
-
       <div class="story-glow"></div>
 
       <div class="story-book story-book-one">
-        <img src="./images/cover-fairy-tales.jpg" alt="Bìa truyện cổ tích">
-        <span>TRUYỆN CỔ TÍCH</span>
+        <img src="./images/cover-mat-biec.jpg" alt="Bìa truyện Mắt Biếc">
+        <span>MẮT BIẾC</span>
       </div>
 
       <div class="story-book story-book-two">
-        <img src="./images/cover-children.jpg" alt="Bìa truyện thiếu nhi">
-        <span>TRUYỆN THIẾU NHI</span>
+        <img src="./images/cover-hoang-tu-be.jpg" alt="Bìa truyện Hoàng Tử Bé">
+        <span>HOÀNG TỬ BÉ</span>
       </div>
 
       <div class="story-book story-book-three">
-        <img src="./images/cover-literature.jpg" alt="Bìa sách văn học">
-        <span>TỦ SÁCH VĂN HỌC</span>
+        <img src="./images/cover-su-tich-dua-hau.jpg" alt="Bìa truyện Sự tích dưa hấu">
+        <span>SỰ TÍCH DƯA HẤU</span>
       </div>
 
       <div class="story-caption">
         <strong>THẾ GIỚI TRONG TỪNG TRANG SÁCH</strong>
         <small>ĐỌC · HỌC · KHÁM PHÁ</small>
       </div>
-
     </div>
   </section>
 
-  <!-- THỐNG KÊ -->
   <section class="stats" aria-label="Thông tin thư viện">
-    <div>
-      <strong id="documentCount">0</strong>
-      <span>Tổng tài nguyên</span>
-    </div>
-    <div>
-      <strong>24/7</strong>
-      <span>Truy cập linh hoạt</span>
-    </div>
-    <div>
-      <strong>∞</strong>
-      <span>Khám phá tri thức</span>
-    </div>
+    <div><strong id="documentCount">0</strong><span>Tổng tài nguyên</span></div>
+    <div><strong>24/7</strong><span>Truy cập linh hoạt</span></div>
+    <div><strong>∞</strong><span>Khám phá tri thức</span></div>
   </section>
 
-  <!-- ĐĂNG NHẬP VÀ ĐĂNG KÝ -->
   <section id="authPanel" class="auth-panel">
-
     <div class="auth-top">
       <div>
         <span class="eyebrow">KHU VỰC THÀNH VIÊN</span>
         <h2>Đăng nhập / Đăng ký</h2>
-        <p class="auth-description">
-          Đăng nhập để đăng tài liệu sau khi được quản trị viên duyệt.
-          Khách vẫn có thể xem thư viện.
-        </p>
+        <p class="auth-description">Đăng nhập để đăng tài liệu sau khi được quản trị viên duyệt. Khách vẫn có thể xem thư viện.</p>
       </div>
-
       <p id="authStatus">Đang kiểm tra tài khoản...</p>
     </div>
-
     <div id="authForm" class="auth-form">
-      <input
-        id="authEmail"
-        type="email"
-        placeholder="Địa chỉ Gmail"
-        autocomplete="email"
-        aria-label="Địa chỉ Gmail"
-      >
-
-      <input
-        id="authPassword"
-        type="password"
-        placeholder="Mật khẩu (ít nhất 8 ký tự)"
-        autocomplete="current-password"
-        aria-label="Mật khẩu"
-      >
-
-      <button id="loginButton" type="button" class="button-primary">
-        Đăng nhập
-      </button>
-
-      <button id="registerButton" type="button" class="button-secondary">
-        Đăng ký
-      </button>
+      <input id="authEmail" type="email" placeholder="Địa chỉ Gmail" autocomplete="email" aria-label="Địa chỉ Gmail">
+      <input id="authPassword" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)" autocomplete="current-password" aria-label="Mật khẩu">
+      <button id="loginButton" type="button" class="button-primary">Đăng nhập</button>
+      <button id="registerButton" type="button" class="button-secondary">Đăng ký</button>
     </div>
-
-    <button id="logoutButton" type="button" class="button-secondary" hidden>
-      Đăng xuất
-    </button>
-
+    <button id="logoutButton" type="button" class="button-secondary" hidden>Đăng xuất</button>
     <div id="adminPanel" class="admin-panel" hidden>
       <h3>⚙ Quản trị thành viên</h3>
       <p>Danh sách tài khoản đang chờ duyệt:</p>
       <div id="pendingMembers">Đang tải...</div>
     </div>
-
   </section>
 
-  <!-- THƯ VIỆN -->
   <section class="library-section" id="library">
-
     <div class="section-heading">
       <div>
         <span class="eyebrow">KHÁM PHÁ TRI THỨC</span>
         <h2>Thư viện của bạn</h2>
         <p>Chọn một khu vực để bắt đầu khám phá.</p>
       </div>
-
-      <span class="live-indicator">
-        <i></i> KHO TÀI NGUYÊN
-      </span>
+      <span class="live-indicator"><i></i> KHO TÀI NGUYÊN</span>
     </div>
 
-    <!-- CÁC KHU VỰC -->
     <div class="library-tabs" role="tablist" aria-label="Các khu vực thư viện">
-
-      <button
-        class="library-tab active"
-        data-view="documents"
-        type="button"
-        role="tab"
-        aria-selected="true"
-      >
-        <span>▤</span>
-        <b>Kho tài liệu</b>
-        <small>PDF và bài học</small>
-      </button>
-
-      <button
-        class="library-tab"
-        data-view="images"
-        type="button"
-        role="tab"
-        aria-selected="false"
-      >
-        <span>▧</span>
-        <b>Thư viện hình ảnh</b>
-        <small>Ảnh và tư liệu</small>
-      </button>
-
-      <button
-        class="library-tab"
-        data-view="videos"
-        type="button"
-        role="tab"
-        aria-selected="false"
-      >
-        <span>▶</span>
-        <b>Thư viện video</b>
-        <small>Video bài giảng</small>
-      </button>
-
+      <button class="library-tab active" data-view="documents" type="button" role="tab" aria-selected="true"><span>▤</span><b>Kho tài liệu</b><small>PDF và bài học</small></button>
+      <button class="library-tab" data-view="images" type="button" role="tab" aria-selected="false"><span>▧</span><b>Thư viện hình ảnh</b><small>Ảnh và tư liệu</small></button>
+      <button class="library-tab" data-view="videos" type="button" role="tab" aria-selected="false"><span>▶</span><b>Thư viện video</b><small>Video bài giảng</small></button>
     </div>
 
     <div class="library-toolbar">
       <div>
         <h3 id="currentViewTitle">Kho tài liệu</h3>
-        <p id="currentViewDescription">
-          Tài liệu PDF phục vụ học tập và nghiên cứu.
-        </p>
+        <p id="currentViewDescription">Tài liệu PDF phục vụ học tập và nghiên cứu.</p>
       </div>
-
       <a class="text-link" href="#upload">＋ Thêm nội dung</a>
     </div>
 
-    <!-- BỘ LỌC -->
     <div class="filters" id="subjectFilters">
-      <button class="filter active" data-filter="all" type="button">
-        Tất cả môn học
-      </button>
-
-      <button class="filter" data-filter="math" type="button">
-        Toán học
-      </button>
-
-      <button class="filter" data-filter="literature" type="button">
-        Ngữ văn
-      </button>
-
-      <button class="filter" data-filter="english" type="button">
-        Tiếng Anh
-      </button>
-
-      <button class="filter" data-filter="science" type="button">
-        Khoa học
-      </button>
+      <button class="filter active" data-filter="all" type="button">Tất cả môn học</button>
+      <button class="filter" data-filter="math" type="button">Toán học</button>
+      <button class="filter" data-filter="literature" type="button">Ngữ văn</button>
+      <button class="filter" data-filter="english" type="button">Tiếng Anh</button>
+      <button class="filter" data-filter="science" type="button">Khoa học</button>
     </div>
 
     <div class="resource-grid" id="bookGrid"></div>
-
     <div class="empty-state" id="emptyState">
       <span>⌕</span>
       <h3>Chưa có tài liệu nào</h3>
-      <p>
-        Khu vực này hiện chưa có tài nguyên.
-        Em có thể quay lại sau hoặc đóng góp nội dung mới.
-      </p>
+      <p>Khu vực này hiện chưa có tài nguyên. Em có thể quay lại sau hoặc đóng góp nội dung mới.</p>
       <a class="button-primary" href="#upload">＋ Đăng tải nội dung</a>
     </div>
-
   </section>
 
-  <!-- KHU VỰC ĐĂNG TẢI -->
   <section class="upload-section" id="upload">
-
     <div class="upload-intro">
       <span class="eyebrow">ĐÓNG GÓP TRI THỨC</span>
       <h2>Chia sẻ tài nguyên mới</h2>
-
-      <p>
-        Thành viên đã được quản trị viên duyệt có thể đăng
-        tài liệu, hình ảnh hoặc video lên thư viện.
-      </p>
-
+      <p>Thành viên đã được quản trị viên duyệt có thể đăng tài liệu, hình ảnh hoặc video lên thư viện.</p>
       <div class="upload-tip">
         <b>✦ Lưu ý</b>
-        <span>
-          Video cần có ảnh bìa để hiển thị rõ ràng
-          và giúp người xem dễ nhận biết.
-        </span>
+        <span>Video cần có ảnh bìa để hiển thị rõ ràng và giúp người xem dễ nhận biết.</span>
       </div>
     </div>
 
     <form id="uploadForm" class="upload-form">
-
       <div class="form-row">
-
         <div class="form-group">
           <label for="documentName">Tên nội dung *</label>
-          <input
-            id="documentName"
-            type="text"
-            maxlength="100"
-            placeholder="Ví dụ: Bài giảng Toán học lớp 9"
-            required
-          >
+          <input id="documentName" type="text" maxlength="100" placeholder="Ví dụ: Bài giảng Toán học lớp 9" required>
         </div>
-
         <div class="form-group">
           <label for="documentAuthor">Tác giả *</label>
-          <input
-            id="documentAuthor"
-            type="text"
-            maxlength="80"
-            placeholder="Tên tác giả hoặc người đăng"
-            required
-          >
+          <input id="documentAuthor" type="text" maxlength="80" placeholder="Tên tác giả hoặc người đăng" required>
         </div>
-
       </div>
-
       <div class="form-group">
         <label for="documentCategory">Môn học *</label>
-
         <select id="documentCategory" required>
           <option value="">-- Chọn môn học --</option>
           <option value="math">Toán học</option>
@@ -332,139 +170,44 @@
           <option value="science">Khoa học</option>
         </select>
       </div>
-
-      <!-- CHỌN LOẠI TÀI NGUYÊN -->
-      <div class="form-group">
-        <label for="uploadType">Loại nội dung *</label>
-
-        <select id="uploadType" required>
-          <option value="pdf">Tài liệu PDF</option>
-          <option value="image">Hình ảnh</option>
-          <option value="video">Video</option>
-        </select>
-      </div>
-
-      <!-- TỆP PDF -->
       <div class="form-group" id="pdfFileGroup">
         <label for="documentFile">Chọn tệp PDF *</label>
-
-        <input
-          id="documentFile"
-          type="file"
-          accept=".pdf,application/pdf"
-        >
-
-        <small id="fileNote" class="file-note">
-          Tệp PDF tối đa 20 MB.
-        </small>
+        <input id="documentFile" type="file" accept=".pdf,application/pdf">
+        <small id="fileNote" class="file-note">Tệp PDF tối đa 20 MB.</small>
       </div>
-
-      <!-- TỆP ẢNH HOẶC VIDEO -->
-      <div class="form-group" id="mediaFileGroup" hidden>
-        <label for="mediaFile">Chọn hình ảnh hoặc video *</label>
-
-        <input
-          id="mediaFile"
-          type="file"
-          accept="image/jpeg,image/png,image/webp"
-        >
-
-        <small id="mediaFileNote" class="file-note">
-          Ảnh JPG, PNG, WEBP tối đa 8 MB;
-          video MP4 tối đa 45 MB.
-        </small>
-      </div>
-
-      <!-- ẢNH BÌA VIDEO -->
-      <div class="form-group" id="thumbnailGroup" hidden>
-        <label for="thumbnailFile">Chọn ảnh bìa video *</label>
-
-        <input
-          id="thumbnailFile"
-          type="file"
-          accept="image/jpeg,image/png,image/webp"
-        >
-
-        <small id="thumbnailNote" class="file-note">
-          Ảnh bìa JPG, PNG hoặc WEBP, tối đa 5 MB.
-        </small>
-      </div>
-
-      <button
-        class="button-primary submit-button"
-        type="submit"
-        id="uploadButton"
-      >
-        ＋ Đăng vào thư viện
-      </button>
-
+      <button class="button-primary submit-button" type="submit" id="uploadButton">＋ Đăng vào thư viện</button>
       <p class="form-message" id="formMessage" role="status"></p>
-
     </form>
-
   </section>
 
-  <!-- GIỚI THIỆU -->
   <section class="about-section" id="about">
-
     <div class="about-symbol">✦</div>
-
     <div>
       <span class="eyebrow">HỌC TẬP · CHIA SẺ · PHÁT TRIỂN</span>
       <h2>Tri thức trong tầm tay.</h2>
-
-      <p>
-        Thư viện số là không gian học tập trực tuyến,
-        góp phần lan tỏa văn hóa đọc và hỗ trợ hoạt động
-        dạy, học trong nhà trường.
-      </p>
+      <p>Thư viện số là không gian học tập trực tuyến, góp phần lan tỏa văn hóa đọc và hỗ trợ hoạt động dạy, học trong nhà trường.</p>
     </div>
-
     <a href="#library">Khám phá thư viện ↗</a>
-
   </section>
-
 </main>
 
-<!-- CHÂN TRANG -->
 <footer>
   <b>THƯ VIỆN SỐ</b>
   <span>© 2026 · THƯ VIỆN SỐ TRƯỜNG HỌC</span>
   <span>ĐỌC · HỌC · KHÁM PHÁ</span>
 </footer>
 
-<!-- HỘP THÔNG BÁO -->
 <div class="modal" id="modal" aria-hidden="true">
-
   <div class="modal-content">
-
-    <button
-      class="modal-close"
-      id="closeModal"
-      type="button"
-      aria-label="Đóng"
-    >
-      ×
-    </button>
-
+    <button class="modal-close" id="closeModal" type="button" aria-label="Đóng">×</button>
     <span class="eyebrow">THƯ VIỆN SỐ</span>
-
     <h2 id="modalTitle">Thông báo</h2>
-
     <p id="modalText"></p>
-
-    <button class="button-primary" id="confirmBtn" type="button">
-      Đã hiểu
-    </button>
-
+    <button class="button-primary" id="confirmBtn" type="button">Đã hiểu</button>
   </div>
 </div>
 
-<!-- SUPABASE -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<!-- JAVASCRIPT -->
-<script src="./app.js?v=6"></script>
-
+<script src="app.js?v=6"></script>
 </body>
 </html>
